@@ -1,0 +1,30 @@
+*Read this page in [日本語](Home-JA)*
+
+# Welcome to the Tailormade Wiki!
+Thank you for playing with the Tailormade MOD!
+Tailormade is an armor customization MOD that allows you to change the appearance of your Minecraft armor into your own custom designs while keeping its original stats and performance intact.
+**Currently, only NeoForge / 1.21.1 is supported.**
+
+## Getting Started
+- [Installation](Installation)
+- [Tailoring Steps](Tailoring-Steps)
+
+## Added Features
+- [Items and Blocks](Items-and-Blocks)
+- [Crafting Recipes](Recipes)
+- [Configuration](Configuration)
+- [Commands](Commands)
+
+## In-Depth Guides
+- [Detailed Editor Usage](Editor)
+- [Managing Patterns](Manager)
+- [Reverting Armor Appearance](Bleach)
+- [External Network Access](External-Access)
+
+## Bug Reports, Requests & Feedback
+Bug reports, suggestions, and feedback are always welcome!
+Feel free to open an issue on the [GitHub Issues Page](https://github.com/igucheese/tailormade/issues).
+
+*Note: When reporting bugs, providing details about the issue and specific steps to reproduce it would be greatly appreciated.*
+
+*Note: Please understand that we may not be able to accommodate all feature requests and suggestions.*
