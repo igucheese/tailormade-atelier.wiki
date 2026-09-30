@@ -6,7 +6,7 @@ Here is a step-by-step guide on how to transform standard armor pieces into cust
 ## Prerequisites
 For crafting recipes of custom items and blocks, check out the [Crafting Recipes](Crafting-Recipes) page!
 - Armor to tailor (Vanilla or MOD armor are both supported)
-- Matching Pattern item for the corresponding armor piece
+- Design Pattern item
 - Red, Blue, and Green Dyes (Vanilla items)
 - Design Bench (Block)
 - Tailoring Bench (Block)
@@ -16,11 +16,11 @@ For crafting recipes of custom items and blocks, check out the [Crafting Recipes
 2. Place the Pattern and Armor into the Tailoring Bench to craft your custom clothing!
 
 ## Step 1: Prepare a Pattern
-Craft the "Pattern" for the specific piece of clothing/armor you want to customize.
+Craft the "Design Pattern" with paper and a black dye.
 
 ## Step 2: Create Your Design
 1. Interact with the Design Bench.
-2. Place the prepared Pattern into the top-left slot of the Design Bench. The grid for that specific clothing part will appear in the editor, allowing you to start drawing.
+2. Place the prepared Pattern into the top-left slot of the Design Bench, then select the part you want to design. The grid for that specific clothing part will appear in the editor, allowing you to start drawing.
 3. **Draw your design!** This is where your creativity shines. If you get stuck or want a standard base, click the "TEMPLATES" button on the bottom-left to load a template for that part. For details on editor usage, see the [Editor Page](Editor).
 4. Save your design using the button at the bottom-right of the editor. Optionally, you can name your pattern using the input field above the save button.
 
