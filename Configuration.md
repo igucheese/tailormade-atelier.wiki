@@ -2,5 +2,5 @@
 
 # Configuration
 
-There are currently no configurable options available.
-In future updates, I plan to allow configuration of options such as adjustment factors for tailoring dyes.
+## Tailoring Ink Cost Multiplier
+- `dyeCostMultiplier`: Specifies a multiplier for the amount of ink required when tailoring compared to the default value. (Type: `float`)

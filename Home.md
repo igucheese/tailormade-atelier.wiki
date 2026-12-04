@@ -16,10 +16,16 @@ Tailormade is an armor customization MOD that allows you to change the appearanc
 - [Configuration](Configuration)
 - [Commands](Commands)
 
-## In-Depth Guides
-- [Detailed Editor Usage](Editor)
-- [Managing Patterns](Manager)
+## Let's Play with Tailormade!
+- [Design Editor](Editor)
 - [Reverting Armor Appearance](Bleach)
+- [Editing Skin Textures](PowderRoom)
+- [Customizing Underwear](Wardrobe)
+- [Design Catalog](Showcase)
+- [Displaying Clothes](Display)
+
+## In-Depth Guides
+- [Managing Patterns](Manager)
 - [External Network Access](External-Access)
 
 ## Bug Reports, Requests & Feedback

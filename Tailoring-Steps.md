@@ -26,7 +26,7 @@ Craft the "Design Pattern" with paper and a black dye.
 
 ## Step 3: Tailor the Armor
 1. Interact with the Tailoring Bench.
-2. Insert: ① Pattern, ② Armor, and ③ Red, Blue, and Green Dyes into the Tailoring Bench. Note that 1 dye refills 100 units of ink, and each color tank can hold up to 3,200 units of ink.
+2. Insert: ① Pattern, ② Armor, and ③ Red, Blue, and Green Dyes into the Tailoring Bench. Note that 1 dye refills 100 units of ink, and each color tank can hold up to 6,400 units of ink.
 3. Once you have enough ink, click the "Tailor" button at the bottom-right to complete the process. Optionally, you can specify a name and serial number for the clothing using the input field above the button.
 
 ## Need to revert tailored armor back to normal?
